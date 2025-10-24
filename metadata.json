@@ -1,0 +1,5 @@
+{
+  "name": "Emily AI Chat",
+  "description": "A Gemini-style chat interface with a dark, soft theme. The AI, named Emily, provides low-latency, streaming responses using gemini-2.5-flash-lite.",
+  "requestFramePermissions": []
+}
